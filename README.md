@@ -1,12 +1,12 @@
 # Unduhan Sulo
 
-Diperbarui 1 Des 2026, 12.03 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 2 Des 2026, 06.31 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **807** | 33 | 807 |
-| Ekstensi (zip) | **44** | 0 | 44 |
-| iPhone (ipa) | **101** | 4 | 101 |
+| APK Android | **839** | 32 | 803 |
+| Ekstensi (zip) | **44** | 0 | 28 |
+| iPhone (ipa) | **108** | 7 | 108 |
 
 ## Per hari, 14 hari terakhir
 
@@ -20,6 +20,7 @@ APK Android
 29 Nov  ████████████████████████ 291
 30 Nov  ███████ 79
  1 Des  ███ 33
+ 2 Des  ███ 32
 ```
 
 Ekstensi (zip)
@@ -32,6 +33,7 @@ Ekstensi (zip)
 29 Nov  █ 10
 30 Nov  █ 3
  1 Des   0
+ 2 Des   0
 ```
 
 iPhone (ipa)
@@ -44,12 +46,14 @@ iPhone (ipa)
 29 Nov  █████ 56
 30 Nov  █ 16
  1 Des  █ 4
+ 2 Des  █ 7
 ```
 
 ## Unduhan terakhir
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 1 Des 12.03 sampai 2 Des 06.31 | +32 |  | +7 |
 | 30 Nov 21.24 sampai 1 Des 12.03 | +33 |  | +4 |
 | 30 Nov 11.06 sampai 21.24 | +39 | +2 | +10 |
 | 30 Nov 05.54 sampai 11.06 | +25 | +1 | +5 |
@@ -61,7 +65,6 @@ iPhone (ipa)
 | 28 Nov 10.46 sampai 18.55 | +116 | +2 | +25 |
 | 28 Nov 04.19 sampai 10.46 | +5 | +1 |  |
 | 27 Nov 19.42 sampai 28 Nov 04.19 | +6 |  |  |
-| 27 Nov 10.57 sampai 19.42 | +18 |  |  |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -69,9 +72,9 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.1.0 | `sulo-1.1.0-android.apk` | 519 |
+| v1.1.0 | `sulo-1.1.0-android.apk` | 551 |
 | v1.1.0 | `sulo-1.1.0-ekstensi.zip` | 15 |
-| v1.1.0 | `sulo-1.1.0-ios.ipa` | 101 |
+| v1.1.0 | `sulo-1.1.0-ios.ipa` | 108 |
 | v1.0.0 | `sulo-1.0.0-android.apk` | 288 |
 | v1.0.0 | `sulo-1.0.0-ekstensi.zip` | 29 |
 
