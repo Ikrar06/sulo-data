@@ -225,6 +225,17 @@
             }
           },
           "additionalProperties": false
+        },
+        "attendanceScan": {
+          "type": "object",
+          "description": "'Pindai presensi' on the phone apps (1.2.0): the camera reads the lecturer's QR code and SIKOLA's own attendance page opens with the session Sulo holds. Off unless enabled is true.",
+          "properties": {
+            "enabled": {
+              "type": "boolean",
+              "description": "true offers the scanner; false or absent hides it everywhere."
+            }
+          },
+          "additionalProperties": false
         }
       },
       "additionalProperties": false
@@ -296,6 +307,46 @@
           "additionalProperties": false
         }
       },
+      "additionalProperties": false
+    },
+    "announcement": {
+      "type": "object",
+      "description": "The ask for feedback (1.2.0), shown as a dialog in the extension and the phone apps. Carries no link: the form's address is the apps' own. A new id asks again; removing this object stops the ask everywhere.",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9-]{0,39}$",
+          "description": "Lowercase letters, digits and hyphens. Answers are kept per id."
+        },
+        "store": {
+          "type": "boolean",
+          "description": "The extension may offer its Chrome Web Store listing beside the form."
+        },
+        "text": {
+          "type": "object",
+          "description": "The ask's own sentence in both languages; absent: the apps' words.",
+          "properties": {
+            "id": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 240
+            },
+            "en": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 240
+            }
+          },
+          "required": [
+            "id",
+            "en"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id"
+      ],
       "additionalProperties": false
     }
   },
