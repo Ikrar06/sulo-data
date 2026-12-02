@@ -135,7 +135,7 @@ The ask for feedback (1.2.0), a small dialog in the extension and the phone apps
 | `store` | Optional. `true` lets the extension offer its Chrome Web Store listing beside the form. |
 | `text` | Optional `{ "id": "...", "en": "..." }`, at most 240 characters each: the ask's own sentence in place of the apps' words. |
 
-It carries no link: the form's address is the apps' own, never the config's. Someone who updated is asked at their next open; a new install after 3 days. "Nanti saja" hides it for 7 days, and a second one ends it; opening the form or "Tidak, terima kasih" ends it. Removing the object stops the ask everywhere. Apps before 1.2.0 ignore it.
+It carries no link: the form's address is the apps' own, never the config's. Someone who updated is asked at their next open; a new install after 3 days. "Nanti saja" hides it for 3 days, and a second one ends it; opening the form or "Tidak, terima kasih" ends it. Removing the object stops the ask everywhere. Apps before 1.2.0 ignore it.
 
 ## Academic calendar
 
