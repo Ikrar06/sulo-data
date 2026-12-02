@@ -117,6 +117,26 @@ Tells the iPhone app that a new version exists. The iPhone app reads only this s
 - `versionCode` is the app's CFBundleVersion, with the same rule as Android (1.1.0 = 10100). `url` must be an .ipa asset of one of Ikrar06's GitHub releases. `sha256` and `size` (bytes) come from the release workflow (`.github/workflows/ios-release.yml` in the main repository). One invalid field makes the app ignore the whole section.
 - `minVersionCode` and `requiredFrom` work as on Android: below `minVersionCode`, from `requiredFrom`, one "update required" screen, and nothing is sent to SIKOLA until the update. "See latest data" there shows the old data read-only, with no request; `readOnlyAllowed: false` turns that off for a heavy security fix.
 
+### mobile.attendanceScan
+
+`"attendanceScan": { "enabled": true }` inside `"mobile"` offers "Pindai presensi" in the phone apps (1.2.0): the camera reads the lecturer's QR code and SIKOLA's own attendance page opens with the session Sulo holds. SIKOLA records; Sulo chooses no status and presses nothing. Absent or `false` hides it everywhere, and that is the default. Turn it on only after it has been tried in a real class; set it back to `false` to take it away again (it reaches phones as described under "How fast a change reaches users").
+
+### announcement
+
+The ask for feedback (1.2.0), a small dialog in the extension and the phone apps:
+
+```json
+"announcement": { "id": "masukan-1", "store": true }
+```
+
+| Field | Meaning |
+| --- | --- |
+| `id` | Required. Lowercase letters, digits and hyphens, at most 40. Answers are kept on the device per id, so a new id asks everyone again. |
+| `store` | Optional. `true` lets the extension offer its Chrome Web Store listing beside the form. |
+| `text` | Optional `{ "id": "...", "en": "..." }`, at most 240 characters each: the ask's own sentence in place of the apps' words. |
+
+It carries no link: the form's address is the apps' own, never the config's. Someone who updated is asked at their next open; a new install after 3 days. "Nanti saja" hides it for 7 days, and a second one ends it; opening the form or "Tidak, terima kasih" ends it. Removing the object stops the ask everywhere. Apps before 1.2.0 ignore it.
+
 ## Academic calendar
 
 **Unofficial.** Compiled for Sulo from the official documents of Universitas Hasanuddin. **The official document always prevails**; check it for anything important.
