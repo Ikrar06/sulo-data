@@ -10,27 +10,35 @@
       "radarEvery": 3
     },
     "release": {
-      "versionCode": 10100,
-      "versionName": "1.1.0",
-      "url": "https://github.com/Ikrar06/sulo/releases/download/v1.1.0/sulo-1.1.0-android.apk",
-      "sha256": "7a79d772f9023f80ff1e94a8d783a9cafe881a76976e82e1df6cf85106d86425",
+      "versionCode": 10200,
+      "versionName": "1.2.0",
+      "url": "https://github.com/Ikrar06/sulo/releases/download/v1.2.0/sulo-1.2.0-android.apk",
+      "sha256": "de05247526d900818b297e6b5cf127998ee34207531b8dcc79a431a834f36653",
       "notes": {
-        "id": "Sipakamase, nilai tugas dari SIKOLA, tugas sendiri, dan tambah ke kalender HP. Bukan aplikasi resmi Unhas.",
-        "en": "Sipakamase, task grades from SIKOLA, your own tasks, and adding to your phone's calendar. Not an official Unhas app."
+        "id": "Pengingat lebih tepat, nilai tugas tidak lagi berhenti, dan tampilan lebih mulus. Bukan aplikasi resmi Unhas.",
+        "en": "Reminders at the right time, task grades that no longer stop, and a smoother app. Not an official Unhas app."
       }
     },
     "ios": {
       "release": {
-        "versionCode": 10100,
-        "versionName": "1.1.0",
-        "url": "https://github.com/Ikrar06/sulo/releases/download/v1.1.0/sulo-1.1.0-ios.ipa",
-        "sha256": "53e9ecc7cdf815cbc15fd8528aff0e650a13125b7379b947e43e3089c2b0f481",
-        "size": 1513829,
+        "versionCode": 10200,
+        "versionName": "1.2.0",
+        "url": "https://github.com/Ikrar06/sulo/releases/download/v1.2.0/sulo-1.2.0-ios.ipa",
+        "sha256": "a74f803c8c9f7a577375b1e97341c151f55cd8744d268f71d62657a1b0a3f426",
+        "size": 1547954,
         "notes": {
-          "id": "Sulo untuk iPhone versi 1.1.0. Bukan aplikasi resmi Unhas.",
-          "en": "Sulo for iPhone 1.1.0. Not an official Unhas app."
+          "id": "Pengingat lebih tepat, tampilan lebih mulus, dan maskot tidak lagi tersendat. Bukan aplikasi resmi Unhas.",
+          "en": "Reminders at the right time, a smoother app, and a mascot that no longer stutters. Not an official Unhas app."
         }
       }
+    }
+  },
+  "announcement": {
+    "id": "masukan-1",
+    "store": true,
+    "text": {
+      "id": "Sulo sudah diketahui dosen dan rektorat, dan mungkin dikembangkan lebih serius. Untuk itu saya butuh bukti bahwa Sulo berguna buatmu. Mau bantu lewat formulir 1 menit?",
+      "en": "Lecturers and the rectorate now know about Sulo, and it may be developed further. For that I need proof that Sulo is useful to you. Will you help with a 1-minute form?"
     }
   }
 }
