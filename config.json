@@ -9,6 +9,9 @@
       "nightIntervalMinutes": 110,
       "radarEvery": 3
     },
+    "attendanceScan": {
+      "enabled": true
+    },
     "release": {
       "versionCode": 10200,
       "versionName": "1.2.0",
