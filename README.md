@@ -1,11 +1,11 @@
 # Unduhan Sulo
 
-Diperbarui 5 Des 2026, 02.39 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 5 Des 2026, 09.20 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **954** | 6 | 550 |
-| Ekstensi (zip) | **51** | 0 | 20 |
+| APK Android | **964** | 16 | 560 |
+| Ekstensi (zip) | **52** | 1 | 21 |
 | iPhone (ipa) | **122** | 0 | 97 |
 
 ## Per hari, 14 hari terakhir
@@ -23,7 +23,7 @@ APK Android
  2 Des  ███ 32
  3 Des  ██ 25
  4 Des  ███████ 84
- 5 Des  █ 6
+ 5 Des  █ 16
 ```
 
 Ekstensi (zip)
@@ -39,7 +39,7 @@ Ekstensi (zip)
  2 Des   0
  3 Des   0
  4 Des  █ 7
- 5 Des   0
+ 5 Des  █ 1
 ```
 
 iPhone (ipa)
@@ -62,6 +62,7 @@ iPhone (ipa)
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 5 Des 02.39 sampai 09.20 | +10 | +1 |  |
 | 4 Des 17.55 sampai 5 Des 02.39 | +6 |  |  |
 | 4 Des 03.05 sampai 17.55 | +24 |  |  |
 | 3 Des 01.46 sampai 4 Des 03.05 | +60 | +7 | +12 |
@@ -73,7 +74,6 @@ iPhone (ipa)
 | 29 Nov 22.32 sampai 30 Nov 05.54 | +15 |  | +1 |
 | 29 Nov 13.39 sampai 22.32 | +57 | +4 | +13 |
 | 29 Nov 07.59 sampai 13.39 | +58 |  | +13 |
-| 29 Nov 02.39 sampai 07.59 | +19 |  | +3 |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -81,13 +81,13 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.2.0 | `sulo-1.2.0-android.apk` | 85 |
+| v1.2.0 | `sulo-1.2.0-android.apk` | 95 |
 | v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 7 |
 | v1.2.0 | `sulo-1.2.0-ios.ipa` | 10 |
 | v1.1.0 | `sulo-1.1.0-android.apk` | 581 |
 | v1.1.0 | `sulo-1.1.0-ekstensi.zip` | 15 |
 | v1.1.0 | `sulo-1.1.0-ios.ipa` | 112 |
 | v1.0.0 | `sulo-1.0.0-android.apk` | 288 |
-| v1.0.0 | `sulo-1.0.0-ekstensi.zip` | 29 |
+| v1.0.0 | `sulo-1.0.0-ekstensi.zip` | 30 |
 
 Angka ini jumlah unduhan berkas di halaman rilis GitHub, bukan jumlah orang atau pemasangan. Unduhan ulang dan pengambilan otomatis ikut terhitung. Hari pertama memuat semua unduhan sebelum pencatatan dimulai. Riwayat lengkap: `unduhan.csv`.
