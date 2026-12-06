@@ -1,10 +1,10 @@
 # Unduhan Sulo
 
-Diperbarui 6 Des 2026, 07.58 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 6 Des 2026, 13.45 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1000** | 19 | 305 |
+| APK Android | **1010** | 29 | 315 |
 | Ekstensi (zip) | **52** | 0 | 11 |
 | iPhone (ipa) | **125** | 2 | 44 |
 
@@ -24,7 +24,7 @@ APK Android
  3 Des  ██ 25
  4 Des  ███████ 84
  5 Des  ███ 33
- 6 Des  ██ 19
+ 6 Des  ██ 29
 ```
 
 Ekstensi (zip)
@@ -65,6 +65,7 @@ iPhone (ipa)
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 6 Des 07.58 sampai 13.45 | +10 |  |  |
 | 6 Des 02.06 sampai 07.58 | +3 |  |  |
 | 5 Des 17.14 sampai 6 Des 02.06 | +16 |  | +2 |
 | 5 Des 09.20 sampai 17.14 | +17 |  | +1 |
@@ -76,7 +77,6 @@ iPhone (ipa)
 | 1 Des 12.03 sampai 2 Des 06.31 | +32 |  | +7 |
 | 30 Nov 21.24 sampai 1 Des 12.03 | +33 |  | +4 |
 | 30 Nov 11.06 sampai 21.24 | +39 | +2 | +10 |
-| 30 Nov 05.54 sampai 11.06 | +25 | +1 | +5 |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -84,7 +84,7 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.2.0 | `sulo-1.2.0-android.apk` | 131 |
+| v1.2.0 | `sulo-1.2.0-android.apk` | 141 |
 | v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 7 |
 | v1.2.0 | `sulo-1.2.0-ios.ipa` | 13 |
 | v1.1.0 | `sulo-1.1.0-android.apk` | 581 |
