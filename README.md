@@ -1,19 +1,18 @@
 # Unduhan Sulo
 
-Diperbarui 8 Des 2026, 22.35 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 9 Des 2026, 08.57 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1059** | 12 | 252 |
-| Ekstensi (zip) | **54** | 1 | 10 |
-| iPhone (ipa) | **128** | 1 | 27 |
+| APK Android | **1060** | 1 | 221 |
+| Ekstensi (zip) | **54** | 0 | 10 |
+| iPhone (ipa) | **128** | 0 | 20 |
 
 ## Per hari, 14 hari terakhir
 
 APK Android
 
 ```
-25 Nov  ███ 36
 26 Nov  ████████████████ 189
 27 Nov  ████ 52
 28 Nov  ██████████ 127
@@ -27,12 +26,12 @@ APK Android
  6 Des  ███ 42
  7 Des  ██ 24
  8 Des  █ 12
+ 9 Des  █ 1
 ```
 
 Ekstensi (zip)
 
 ```
-25 Nov  █ 16
 26 Nov  █ 5
 27 Nov  █ 7
 28 Nov  █ 3
@@ -46,12 +45,12 @@ Ekstensi (zip)
  6 Des   0
  7 Des  █ 1
  8 Des  █ 1
+ 9 Des   0
 ```
 
 iPhone (ipa)
 
 ```
-25 Nov   0
 26 Nov   0
 27 Nov   0
 28 Nov  ██ 25
@@ -65,12 +64,14 @@ iPhone (ipa)
  6 Des  █ 2
  7 Des  █ 2
  8 Des  █ 1
+ 9 Des   0
 ```
 
 ## Unduhan terakhir
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 8 Des 22.35 sampai 9 Des 08.57 | +1 |  |  |
 | 8 Des 11.13 sampai 22.35 | +7 | +1 | +1 |
 | 7 Des 21.52 sampai 8 Des 11.13 | +5 |  |  |
 | 7 Des 11.22 sampai 21.52 | +14 | +1 | +2 |
@@ -82,7 +83,6 @@ iPhone (ipa)
 | 5 Des 17.14 sampai 6 Des 02.06 | +16 |  | +2 |
 | 5 Des 09.20 sampai 17.14 | +17 |  | +1 |
 | 5 Des 02.39 sampai 09.20 | +10 | +1 |  |
-| 4 Des 17.55 sampai 5 Des 02.39 | +6 |  |  |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -90,7 +90,7 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.2.0 | `sulo-1.2.0-android.apk` | 190 |
+| v1.2.0 | `sulo-1.2.0-android.apk` | 191 |
 | v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 9 |
 | v1.2.0 | `sulo-1.2.0-ios.ipa` | 16 |
 | v1.1.0 | `sulo-1.1.0-android.apk` | 581 |
