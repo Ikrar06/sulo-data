@@ -1,8 +1,8 @@
 {
   "version": 1,
   "issues": {},
-  "consecutiveFailures": 1,
-  "lastRunAt": "2026-12-17T02:45:29.228Z",
+  "consecutiveFailures": 2,
+  "lastRunAt": "2026-12-18T01:42:57.254Z",
   "robots": {
     "fetchedAt": "2026-12-10T10:45:18.041Z",
     "rules": [
@@ -150,9 +150,9 @@
     "bytes": 11411426
   },
   "lastError": {
-    "at": "2026-12-17T02:45:29.228Z",
-    "message": "GET https://www.unhas.ac.id/page-sitemap1.xml: jaringan gagal"
+    "at": "2026-12-18T01:42:57.254Z",
+    "message": "GET https://www.unhas.ac.id/robots.txt: jaringan gagal"
   },
   "lastSuccessAt": "2026-12-16T09:56:57.960Z",
-  "lastCommitAt": "2026-12-17T02:45:29.228Z"
+  "lastCommitAt": "2026-12-18T01:42:57.254Z"
 }
