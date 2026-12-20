@@ -1,12 +1,10 @@
 {
   "version": 1,
-  "issues": {
-    "failing": 14
-  },
-  "consecutiveFailures": 3,
-  "lastRunAt": "2026-12-19T01:43:34.897Z",
+  "issues": {},
+  "consecutiveFailures": 0,
+  "lastRunAt": "2026-12-20T01:23:43.005Z",
   "robots": {
-    "fetchedAt": "2026-12-10T10:45:18.041Z",
+    "fetchedAt": "2026-12-20T01:23:43.005Z",
     "rules": [
       {
         "allow": false,
@@ -51,12 +49,12 @@
     ]
   },
   "sitemap": {
-    "checkedAt": "2026-12-16T09:56:57.960Z",
+    "checkedAt": "2026-12-20T01:23:43.005Z",
     "loc": "https://www.unhas.ac.id/kalender-akademik/?lang=id",
     "lastmod": "2026-10-21T09:53:25+08:00"
   },
   "page": {
-    "fetchedAt": "2026-12-10T10:45:18.041Z",
+    "fetchedAt": "2026-12-20T01:23:43.005Z",
     "lastmod": "2026-10-21T09:53:25+08:00",
     "rows": [
       "Kegiatan | Semester awal (ganjil) | Semester akhir (genap)",
@@ -140,7 +138,7 @@
     ]
   },
   "pdfHead": {
-    "checkedAt": "2026-12-10T10:45:18.041Z",
+    "checkedAt": "2026-12-20T01:23:43.005Z",
     "status": 200,
     "contentLength": "11411426",
     "lastModified": "Wed, 14 Oct 2026 06:13:55 GMT",
@@ -151,10 +149,7 @@
     "sha256": "e778ecddb0833418d2a0547f0872fca09d6ed1ef4676880175904aea6bd8155b",
     "bytes": 11411426
   },
-  "lastError": {
-    "at": "2026-12-19T01:43:34.897Z",
-    "message": "GET https://www.unhas.ac.id/robots.txt: jaringan gagal"
-  },
-  "lastSuccessAt": "2026-12-16T09:56:57.960Z",
-  "lastCommitAt": "2026-12-19T01:43:34.897Z"
+  "lastError": null,
+  "lastSuccessAt": "2026-12-20T01:23:43.005Z",
+  "lastCommitAt": "2026-12-20T01:23:43.005Z"
 }
