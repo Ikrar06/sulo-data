@@ -1,38 +1,37 @@
 # Unduhan Sulo
 
-Diperbarui 20 Des 2026, 21.41 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 21 Des 2026, 01.55 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1195** | 8 | 90 |
+| APK Android | **1195** | 0 | 78 |
 | Ekstensi (zip) | **59** | 0 | 4 |
-| iPhone (ipa) | **139** | 0 | 8 |
+| iPhone (ipa) | **139** | 0 | 6 |
 
 ## Per hari, 14 hari terakhir
 
 APK Android
 
 ```
- 7 Des  ████████████████████████ 24
- 8 Des  ████████████ 12
- 9 Des  █████████████ 13
-10 Des  █████ 5
-11 Des  ███████████ 11
-12 Des  █████ 5
-13 Des  ████████████ 12
-14 Des  ████████████ 12
-15 Des  ████████████ 12
-16 Des  ████████████████████ 20
-17 Des  ██████████ 10
-18 Des  ████████████████████ 20
-19 Des  ████████ 8
-20 Des  ████████ 8
+ 8 Des  ██████████████ 12
+ 9 Des  ████████████████ 13
+10 Des  ██████ 5
+11 Des  █████████████ 11
+12 Des  ██████ 5
+13 Des  ██████████████ 12
+14 Des  ██████████████ 12
+15 Des  ██████████████ 12
+16 Des  ████████████████████████ 20
+17 Des  ████████████ 10
+18 Des  ████████████████████████ 20
+19 Des  ██████████ 8
+20 Des  ██████████ 8
+21 Des   0
 ```
 
 Ekstensi (zip)
 
 ```
- 7 Des  █ 1
  8 Des  █ 1
  9 Des   0
 10 Des   0
@@ -46,12 +45,12 @@ Ekstensi (zip)
 18 Des   0
 19 Des   0
 20 Des   0
+21 Des   0
 ```
 
 iPhone (ipa)
 
 ```
- 7 Des  ██ 2
  8 Des  █ 1
  9 Des   0
 10 Des   0
@@ -65,6 +64,7 @@ iPhone (ipa)
 18 Des  ██ 2
 19 Des   0
 20 Des   0
+21 Des   0
 ```
 
 ## Unduhan terakhir
