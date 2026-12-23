@@ -1,15 +1,15 @@
 {
   "tanggal": "2026-12-23",
-  "waktu": "2026-12-22T22:05:08Z",
-  "apk": 1209,
+  "waktu": "2026-12-23T02:12:18Z",
+  "apk": 1210,
   "ekstensi": 62,
-  "iphone": 145,
+  "iphone": 148,
   "berkas": [
     {
       "tag": "v1.2.0",
       "berkas": "sulo-1.2.0-android.apk",
       "jenis": "apk",
-      "total": 340
+      "total": 341
     },
     {
       "tag": "v1.2.0",
@@ -21,7 +21,7 @@
       "tag": "v1.2.0",
       "berkas": "sulo-1.2.0-ios.ipa",
       "jenis": "iphone",
-      "total": 32
+      "total": 34
     },
     {
       "tag": "v1.1.0",
@@ -39,7 +39,7 @@
       "tag": "v1.1.0",
       "berkas": "sulo-1.1.0-ios.ipa",
       "jenis": "iphone",
-      "total": 113
+      "total": 114
     },
     {
       "tag": "v1.0.0",
