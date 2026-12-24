@@ -1,11 +1,11 @@
 # Unduhan Sulo
 
-Diperbarui 24 Des 2026, 09.23 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 24 Des 2026, 15.40 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1214** | 3 | 55 |
-| Ekstensi (zip) | **62** | 0 | 3 |
+| APK Android | **1217** | 6 | 58 |
+| Ekstensi (zip) | **65** | 3 | 6 |
 | iPhone (ipa) | **151** | 3 | 14 |
 
 ## Per hari, 14 hari terakhir
@@ -26,7 +26,7 @@ APK Android
 21 Des  ████████████ 10
 22 Des  █ 1
 23 Des  ██████ 5
-24 Des  ████ 3
+24 Des  ███████ 6
 ```
 
 Ekstensi (zip)
@@ -45,7 +45,7 @@ Ekstensi (zip)
 21 Des  ████ 3
 22 Des   0
 23 Des   0
-24 Des   0
+24 Des  ████ 3
 ```
 
 iPhone (ipa)
@@ -71,6 +71,7 @@ iPhone (ipa)
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 24 Des 09.23 sampai 15.40 | +3 | +3 |  |
 | 24 Des 00.01 sampai 05.09 |  |  | +2 |
 | 23 Des 16.44 sampai 24 Des 00.01 | +3 |  | +1 |
 | 23 Des 10.12 sampai 16.44 | +1 |  |  |
@@ -82,7 +83,6 @@ iPhone (ipa)
 | 21 Des 08.18 sampai 13.49 | +5 |  |  |
 | 21 Des 05.01 sampai 08.18 |  |  | +1 |
 | 20 Des 09.58 sampai 15.32 | +2 |  |  |
-| 20 Des 04.29 sampai 07.17 | +1 |  |  |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -90,13 +90,13 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.2.0 | `sulo-1.2.0-android.apk` | 345 |
-| v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 17 |
+| v1.2.0 | `sulo-1.2.0-android.apk` | 346 |
+| v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 18 |
 | v1.2.0 | `sulo-1.2.0-ios.ipa` | 36 |
-| v1.1.0 | `sulo-1.1.0-android.apk` | 581 |
-| v1.1.0 | `sulo-1.1.0-ekstensi.zip` | 15 |
+| v1.1.0 | `sulo-1.1.0-android.apk` | 582 |
+| v1.1.0 | `sulo-1.1.0-ekstensi.zip` | 16 |
 | v1.1.0 | `sulo-1.1.0-ios.ipa` | 115 |
-| v1.0.0 | `sulo-1.0.0-android.apk` | 288 |
-| v1.0.0 | `sulo-1.0.0-ekstensi.zip` | 30 |
+| v1.0.0 | `sulo-1.0.0-android.apk` | 289 |
+| v1.0.0 | `sulo-1.0.0-ekstensi.zip` | 31 |
 
 Angka ini jumlah unduhan berkas di halaman rilis GitHub, bukan jumlah orang atau pemasangan. Unduhan ulang dan pengambilan otomatis ikut terhitung. Hari pertama memuat semua unduhan sebelum pencatatan dimulai. Riwayat lengkap: `unduhan.csv`.
