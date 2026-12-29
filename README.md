@@ -1,19 +1,18 @@
 # Unduhan Sulo
 
-Diperbarui 29 Des 2026, 16.39 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 30 Des 2026, 00.46 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1231** | 1 | 25 |
+| APK Android | **1232** | 1 | 21 |
 | Ekstensi (zip) | **66** | 0 | 4 |
-| iPhone (ipa) | **155** | 0 | 10 |
+| iPhone (ipa) | **155** | 0 | 7 |
 
 ## Per hari, 14 hari terakhir
 
 APK Android
 
 ```
-16 Des  ████████████████████████ 20
 17 Des  ████████████ 10
 18 Des  ████████████████████████ 20
 19 Des  ██████████ 8
@@ -27,12 +26,12 @@ APK Android
 27 Des  ██ 2
 28 Des  ██ 2
 29 Des  █ 1
+30 Des  █ 1
 ```
 
 Ekstensi (zip)
 
 ```
-16 Des  █ 1
 17 Des  ██ 2
 18 Des   0
 19 Des   0
@@ -46,12 +45,12 @@ Ekstensi (zip)
 27 Des   0
 28 Des  █ 1
 29 Des   0
+30 Des   0
 ```
 
 iPhone (ipa)
 
 ```
-16 Des  ██ 2
 17 Des   0
 18 Des  ██ 2
 19 Des   0
@@ -65,12 +64,14 @@ iPhone (ipa)
 27 Des   0
 28 Des  ██ 2
 29 Des   0
+30 Des   0
 ```
 
 ## Unduhan terakhir
 
 | Waktu (WITA) | APK | Ekstensi | iPhone |
 | --- | ---: | ---: | ---: |
+| 29 Des 16.39 sampai 30 Des 00.46 | +1 |  |  |
 | 28 Des 15.20 sampai 29 Des 01.56 | +1 |  |  |
 | 28 Des 08.36 sampai 15.20 | +1 | +1 | +1 |
 | 28 Des 04.59 sampai 08.36 |  |  | +1 |
@@ -82,7 +83,6 @@ iPhone (ipa)
 | 25 Des 22.29 sampai 26 Des 04.00 | +1 |  |  |
 | 25 Des 14.56 sampai 22.29 |  |  | +1 |
 | 25 Des 08.40 sampai 14.56 | +1 |  |  |
-| 24 Des 23.06 sampai 25 Des 04.35 | +1 |  |  |
 
 GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit, jadi unduhan di sebuah baris terjadi tidak lama sebelum waktu yang tertulis. Kalau pembacaan sempat terlewat, baris itu menulis rentangnya.
 
@@ -90,7 +90,7 @@ GitHub tidak menyimpan waktu tiap unduhan. Totalnya dibaca sekitar tiap 10 menit
 
 | Versi | Berkas | Unduhan |
 | --- | --- | ---: |
-| v1.2.0 | `sulo-1.2.0-android.apk` | 359 |
+| v1.2.0 | `sulo-1.2.0-android.apk` | 360 |
 | v1.2.0 | `sulo-1.2.0-ekstensi.zip` | 19 |
 | v1.2.0 | `sulo-1.2.0-ios.ipa` | 40 |
 | v1.1.0 | `sulo-1.1.0-android.apk` | 583 |
