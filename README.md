@@ -14,6 +14,8 @@ Everything here is served by GitHub Pages at `https://ikrar06.github.io/sulo-dat
 | --- | --- | --- |
 | `config.json` | the extension and the Android app (and the app's background checks) | remote switches and pacing |
 | `schema/config.schema.json` | `validate` | the rules `config.json` must follow |
+| `tema/` | the extension and the phone apps, from 2.0.0 | pictures of other skies, and [the guide](tema/README.md) to skies, greetings, days off and messages (in Indonesian) |
+| `alat/siapkan.py` | the maintainer | cuts the pictures and prints the text for `config.json` |
 | `calendar/latest.json` | the extension and the Android app | the newest academic year of the calendar |
 | `calendar/2026-2027.json` | people, and anything that wants a fixed year | the academic calendar 2026/2027 |
 | `calendar/sulo-inti-s1.ics`, `sulo-wisuda.ics`, `sulo-libur-nasional.ics` | Google Calendar and other calendar apps, when a user subscribes | core undergraduate dates, graduations, national holidays |
@@ -136,6 +138,10 @@ The ask for feedback (1.2.0), a small dialog in the extension and the phone apps
 | `text` | Optional `{ "id": "...", "en": "..." }`, at most 240 characters each: the ask's own sentence in place of the apps' words. |
 
 It carries no link: the form's address is the apps' own, never the config's. Someone who updated is asked at their next open; a new install after 3 days. "Nanti saja" hides it for 3 days, and a second one ends it; opening the form or "Tidak, terima kasih" ends it. Removing the object stops the ask everywhere. Apps before 1.2.0 ignore it.
+
+### themes and broadcasts
+
+Read from Sulo 2.0.0 on; earlier versions ignore them. `themes` swaps the sky, greets on days without classes and names days off; `broadcasts` holds messages to everyone. How to prepare the pictures and write both: [tema/README.md](tema/README.md).
 
 ## Academic calendar
 
