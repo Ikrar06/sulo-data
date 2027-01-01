@@ -1,19 +1,18 @@
 # Unduhan Sulo
 
-Diperbarui 1 Jan 2027, 21.34 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
+Diperbarui 2 Jan 2027, 04.59 WITA. Dibaca ulang otomatis sekitar tiap 10 menit.
 
 | | Total | Hari ini | 7 hari terakhir |
 | --- | ---: | ---: | ---: |
-| APK Android | **1234** | 1 | 10 |
+| APK Android | **1234** | 0 | 8 |
 | Ekstensi (zip) | **66** | 0 | 1 |
-| iPhone (ipa) | **164** | 2 | 12 |
+| iPhone (ipa) | **164** | 0 | 11 |
 
 ## Per hari, 14 hari terakhir
 
 APK Android
 
 ```
-19 Des  █████████████████ 8
 20 Des  █████████████████ 8
 21 Des  ██████████████████████ 10
 22 Des  ██ 1
@@ -27,12 +26,12 @@ APK Android
 30 Des  ████ 2
 31 Des   0
  1 Jan  ██ 1
+ 2 Jan   0
 ```
 
 Ekstensi (zip)
 
 ```
-19 Des   0
 20 Des   0
 21 Des  ███████ 3
 22 Des   0
@@ -46,12 +45,12 @@ Ekstensi (zip)
 30 Des   0
 31 Des   0
  1 Jan   0
+ 2 Jan   0
 ```
 
 iPhone (ipa)
 
 ```
-19 Des   0
 20 Des   0
 21 Des  █████████ 4
 22 Des  ████ 2
@@ -65,6 +64,7 @@ iPhone (ipa)
 30 Des   0
 31 Des  ███████████████ 7
  1 Jan  ████ 2
+ 2 Jan   0
 ```
 
 ## Unduhan terakhir
