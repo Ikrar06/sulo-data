@@ -1,7 +1,7 @@
 {
   "tanggal": "2027-01-02",
-  "waktu": "2027-01-02T01:49:47Z",
-  "apk": 1235,
+  "waktu": "2027-01-02T08:34:11Z",
+  "apk": 1236,
   "ekstensi": 66,
   "iphone": 164,
   "berkas": [
@@ -9,7 +9,7 @@
       "tag": "v1.2.0",
       "berkas": "sulo-1.2.0-android.apk",
       "jenis": "apk",
-      "total": 363
+      "total": 364
     },
     {
       "tag": "v1.2.0",
